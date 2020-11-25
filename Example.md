@@ -1,5 +1,5 @@
 ```lua
-local rm = require("reactionMenu")
+local rm = require("discordia-reaction-menu")
 
 local value = "false"
 
