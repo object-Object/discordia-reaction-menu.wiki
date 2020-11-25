@@ -7,7 +7,8 @@ This page details how to properly create a Page object using `rm.Page()`.
 | choices | table | ✔ || Table of up to 9 [[Choice]] objects. |
 |color|string|✔|✔ (if not provided)|The color of the embed, in the form of a 6 digit hex number. Defaults to `00ff00`.|
 | description | string | ✔ || A text description to go above the choices. This or `getDescription` may be provided, but not both. |
-| title | string |  || Title of the page's embed. |
+| doHistory | boolean |✔|✔ (if not provided)| Whether or not this page should be put in the menu's history (i.e. if the back button should go back to this page). Defaults to `true`. |
+| title | string ||| Title of the page's embed. |
 |type|string||✔|The type of the object.|
 
 ## Methods
