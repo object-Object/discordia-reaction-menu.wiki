@@ -36,6 +36,6 @@ Can be used to include dynamic variables in the description. This or `descriptio
 | data | table |
 | message | Message |
 
-Turns the page into a prompt if present. Called when a message is received from the user who opened the page. Returns the next page to go to, or `true` to go back to the previous page. Prompt pages will not be added to the menu history unless `inHistory` is set to `true`.
+Turns the page into a prompt if present. Called when a message is received from the user who opened the page. Returns the next page to go to, or `true` to go back to the previous page. Unless `inHistory` is manually set to `true`, prompt pages will not be added to the menu history.
 
 **Returns:** [[Page]]
