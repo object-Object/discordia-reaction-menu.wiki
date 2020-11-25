@@ -1,4 +1,4 @@
-This page details the properties and functions of the reactionMenu (`rm`) library.
+This page details the properties and functions of the discordia-reaction-menu (`rm`) library.
 
 ## Properties
 
