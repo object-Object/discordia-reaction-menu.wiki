@@ -13,13 +13,13 @@ This page details how to properly create a Page object using `rm.Page()`.
 
 ## Methods
 
-### getDescription(self, menu, lang)
+### getDescription(self, menu, data)
 
 | Parameter | Type |
 |-|-|
 | self | [[Page]] |
 | menu | [[Menu]] |
-| data | table|nil |
+| data | table |
 
 Can be used to include dynamic variables in the description. This or `description` may be provided, but not both. Should return the description.
 
@@ -27,13 +27,13 @@ Can be used to include dynamic variables in the description. This or `descriptio
 
 ***
 
-### onPrompt(self, menu, lang, message)
+### onPrompt(self, menu, data, message)
 
 | Parameter | Type |
 |-|-|
 | self | [[Page]] |
 | menu | [[Menu]] |
-| data | table|nil |
+| data | table |
 | message | Message |
 
 Called when a message is received from the user who opened the page. Must be provided if `isPrompt` is true. Returns the next page to go to, or `true` to go back to the previous page.
