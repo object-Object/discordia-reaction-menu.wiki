@@ -16,7 +16,7 @@ This page details how to properly create a Choice object using `rm.Choice()`.
 |-|-|
 | self | [[Choice]] |
 | menu | [[Menu]] |
-| data | table|nil |
+| data | table |
 
 A function to be executed if this choice is selected. Either this or `destination` must be provided, but not both. Returns the next page to go to, or `true` to go back to the previous page.
 
@@ -30,7 +30,7 @@ A function to be executed if this choice is selected. Either this or `destinatio
 |-|-|
 | self | [[Choice]] |
 | menu | [[Menu]] |
-| data | table|nil |
+| data | table |
 
 A function to get the value of the choice. If this function is provided, the returned string will be put in brackets after the name.
 
