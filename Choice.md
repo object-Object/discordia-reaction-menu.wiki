@@ -10,7 +10,7 @@ This page details how to properly create a Choice object using `rm.Choice()`.
 
 ## Methods
 
-### onChoose(self, menu, lang)
+### onChoose(self, menu, data)
 
 | Parameter | Type |
 |-|-|
@@ -24,7 +24,7 @@ A function to be executed if this choice is selected. Either this or `destinatio
 
 ***
 
-### getValue(self, menu, lang)
+### getValue(self, menu, data)
 
 | Parameter | Type |
 |-|-|
