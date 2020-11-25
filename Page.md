@@ -7,7 +7,6 @@ This page details how to properly create a Page object using `rm.Page()`.
 | choices | table | ✔ || Table of up to 9 [[Choice]] objects. |
 |color|string|✔|✔ (if not provided)|The color of the embed, in the form of a 6 digit hex number. Defaults to `00ff00`.|
 | description | string | ✔ || A text description to go above the choices. This or `getDescription` may be provided, but not both. |
-| isPrompt | boolean | ✔ || If this is `true`, the menu will wait for a message from the user who opened the page, then pass that message to `onPrompt`. The back button will go to the page before a prompt, not the prompt. |
 | title | string |  || Title of the page's embed. |
 |type|string||✔|The type of the object.|
 
@@ -36,6 +35,6 @@ Can be used to include dynamic variables in the description. This or `descriptio
 | data | table |
 | message | Message |
 
-Called when a message is received from the user who opened the page. Must be provided if `isPrompt` is true. Returns the next page to go to, or `true` to go back to the previous page.
+Called when a message is received from the user who opened the page. Returns the next page to go to, or `true` to go back to the previous page. Prompt pages will not be added to message history.
 
 **Returns:** [[Page]]
