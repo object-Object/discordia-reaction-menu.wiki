@@ -55,6 +55,20 @@ Can be used to include dynamic variables in the title. This or `title` may be pr
 
 ***
 
+### onBack(self, menu, data)
+
+| Parameter | Type |
+|-|-|
+| self | [[Page]] |
+| menu | [[Menu]] |
+| data | table |
+
+Overrides the behaviour of the back button for this page. Returns the next page to go to, or `true` to go back to the previous page (default behaviour).
+
+**Returns:** [[Page]]
+
+***
+
 ### onPrompt(self, menu, data, message)
 
 | Parameter | Type |
